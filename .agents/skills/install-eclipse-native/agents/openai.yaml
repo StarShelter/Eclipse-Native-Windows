@@ -1,0 +1,4 @@
+interface:
+  display_name: "Install Eclipse Native"
+  short_description: "Build and install Eclipse Native for Apple Watch"
+  default_prompt: "Use $install-eclipse-native to install Eclipse Native on my Apple Watch and explain any steps I need to complete."
