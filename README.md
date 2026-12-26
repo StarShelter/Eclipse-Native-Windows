@@ -1,4 +1,6 @@
 # Eclipse Native
+> **Experimental Windows sideload fork:** This branch adds an iPhone companion target and an **unsigned** GitHub Actions IPA for use with third-party WatchBridge. It has **not been verified on a physical Watch**. See the [Windows guide](docs/windows-sideload.zh-CN.md). Original Mac/Xcode instructions remain below.
+
 
 **English** · [简体中文](README.zh-CN.md) · [Install with an agent](.agents/skills/install-eclipse-native/SKILL.md) · [MIT](LICENSE)
 
