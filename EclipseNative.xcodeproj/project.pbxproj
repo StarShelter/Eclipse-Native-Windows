@@ -459,7 +459,7 @@
 			<key>buildSettings</key>
 			<dict>
 				<key>PRODUCT_BUNDLE_IDENTIFIER</key>
-				<string>dev.yranium.eclipsenative46</string>
+				<string>dev.starshelter.eclipsenative.watchkitapp</string>
 				<key>PRODUCT_NAME</key>
 				<string>$(TARGET_NAME)</string>
 				<key>ASSETCATALOG_COMPILER_APPICON_NAME</key>
@@ -488,7 +488,7 @@
 			<key>buildSettings</key>
 			<dict>
 				<key>PRODUCT_BUNDLE_IDENTIFIER</key>
-				<string>dev.yranium.eclipsenative46</string>
+				<string>dev.starshelter.eclipsenative.watchkitapp</string>
 				<key>PRODUCT_NAME</key>
 				<string>$(TARGET_NAME)</string>
 				<key>ASSETCATALOG_COMPILER_APPICON_NAME</key>
@@ -715,6 +715,7 @@
 			<array>
 				<string>2AA55744E58A57B6B6F87B0E</string>
 				<string>290ADA17F8265F13BE4537F5</string>
+				<string>AB0000000000000000000002</string>
 			</array>
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
@@ -731,6 +732,7 @@
 				<string>1644A6D386D3591DB308F2FC</string>
 				<string>6C81C32AE54C59BCBC1FCD7A</string>
 				<string>1CAD5768794151E0B34A840F</string>
+				<string>AB0000000000000000000005</string>
 			</array>
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
@@ -749,6 +751,8 @@
 				<string>2730</string>
 				<key>TargetAttributes</key>
 				<dict>
+					<key>AB0000000000000000000013</key>
+					<dict><key>CreatedOnToolsVersion</key><string>27.3</string><key>ProvisioningStyle</key><string>Automatic</string></dict>
 					<key>EB8F9C5AC3765D808158629F</key>
 					<dict>
 						<key>CreatedOnToolsVersion</key>
@@ -802,6 +806,7 @@
 			<array>
 				<string>EB8F9C5AC3765D808158629F</string>
 				<string>E7D6E35526655A1D9A28F350</string>
+				<string>AB0000000000000000000013</string>
 			</array>
 		</dict>
 		<key>04C9AD352DA15ECB97C9AF23</key>
@@ -961,6 +966,277 @@
 			<string>PBXBuildFile</string>
 			<key>fileRef</key>
 			<string>6D60FE57317D503CA23BE03D</string>
+		</dict>
+		<key>AB0000000000000000000001</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>EclipseHostApp.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>AB0000000000000000000002</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>explicitFileType</key>
+			<string>wrapper.application</string>
+			<key>includeInIndex</key>
+			<integer>0</integer>
+			<key>path</key>
+			<string>EclipseHost.app</string>
+			<key>sourceTree</key>
+			<string>BUILT_PRODUCTS_DIR</string>
+		</dict>
+		<key>AB0000000000000000000003</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>fileRef</key>
+			<string>AB0000000000000000000001</string>
+		</dict>
+		<key>AB0000000000000000000004</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>fileRef</key>
+			<string>2AA55744E58A57B6B6F87B0E</string>
+			<key>settings</key>
+			<dict>
+				<key>ATTRIBUTES</key>
+				<array>
+					<string>RemoveHeadersOnCopy</string>
+				</array>
+			</dict>
+		</dict>
+		<key>AB0000000000000000000005</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXGroup</string>
+			<key>children</key>
+			<array>
+				<string>AB0000000000000000000001</string>
+			</array>
+			<key>path</key>
+			<string>Host</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>AB0000000000000000000006</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXSourcesBuildPhase</string>
+			<key>buildActionMask</key>
+			<integer>2147483647</integer>
+			<key>files</key>
+			<array>
+				<string>AB0000000000000000000003</string>
+			</array>
+			<key>runOnlyForDeploymentPostprocessing</key>
+			<integer>0</integer>
+		</dict>
+		<key>AB0000000000000000000007</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFrameworksBuildPhase</string>
+			<key>buildActionMask</key>
+			<integer>2147483647</integer>
+			<key>files</key>
+			<array>
+			</array>
+			<key>runOnlyForDeploymentPostprocessing</key>
+			<integer>0</integer>
+		</dict>
+		<key>AB0000000000000000000008</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXResourcesBuildPhase</string>
+			<key>buildActionMask</key>
+			<integer>2147483647</integer>
+			<key>files</key>
+			<array>
+			</array>
+			<key>runOnlyForDeploymentPostprocessing</key>
+			<integer>0</integer>
+		</dict>
+		<key>AB0000000000000000000009</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXCopyFilesBuildPhase</string>
+			<key>buildActionMask</key>
+			<integer>2147483647</integer>
+			<key>dstPath</key>
+			<string>$(CONTENTS_FOLDER_PATH)/Watch</string>
+			<key>dstSubfolderSpec</key>
+			<integer>16</integer>
+			<key>files</key>
+			<array>
+				<string>AB0000000000000000000004</string>
+			</array>
+			<key>name</key>
+			<string>Embed Watch Content</string>
+			<key>runOnlyForDeploymentPostprocessing</key>
+			<integer>0</integer>
+		</dict>
+		<key>AB0000000000000000000010</key>
+		<dict>
+			<key>isa</key>
+			<string>XCBuildConfiguration</string>
+			<key>buildSettings</key>
+			<dict>
+				<key>SDKROOT</key>
+				<string>iphoneos</string>
+				<key>SUPPORTED_PLATFORMS</key>
+				<string>iphoneos iphonesimulator</string>
+				<key>IPHONEOS_DEPLOYMENT_TARGET</key>
+				<string>16.0</string>
+				<key>TARGETED_DEVICE_FAMILY</key>
+				<string>1</string>
+				<key>PRODUCT_BUNDLE_IDENTIFIER</key>
+				<string>dev.starshelter.eclipsenative</string>
+				<key>PRODUCT_NAME</key>
+				<string>$(TARGET_NAME)</string>
+				<key>GENERATE_INFOPLIST_FILE</key>
+				<string>YES</string>
+				<key>INFOPLIST_KEY_CFBundleDisplayName</key>
+				<string>Eclipse Native</string>
+				<key>INFOPLIST_KEY_UILaunchScreen_Generation</key>
+				<string>YES</string>
+				<key>SWIFT_VERSION</key>
+				<string>5.0</string>
+				<key>SWIFT_EMIT_LOC_STRINGS</key>
+				<string>YES</string>
+				<key>CODE_SIGN_STYLE</key>
+				<string>Automatic</string>
+				<key>LD_RUNPATH_SEARCH_PATHS</key>
+				<array>
+					<string>$(inherited)</string>
+					<string>@executable_path/Frameworks</string>
+				</array>
+				<key>MARKETING_VERSION</key>
+				<string>0.2.0</string>
+				<key>CURRENT_PROJECT_VERSION</key>
+				<string>4</string>
+				<key>SWIFT_OPTIMIZATION_LEVEL</key>
+				<string>-Onone</string>
+				<key>SWIFT_ACTIVE_COMPILATION_CONDITIONS</key>
+				<string>DEBUG $(inherited)</string>
+			</dict>
+			<key>name</key>
+			<string>Debug</string>
+		</dict>
+		<key>AB0000000000000000000011</key>
+		<dict>
+			<key>isa</key>
+			<string>XCBuildConfiguration</string>
+			<key>buildSettings</key>
+			<dict>
+				<key>SDKROOT</key>
+				<string>iphoneos</string>
+				<key>SUPPORTED_PLATFORMS</key>
+				<string>iphoneos iphonesimulator</string>
+				<key>IPHONEOS_DEPLOYMENT_TARGET</key>
+				<string>16.0</string>
+				<key>TARGETED_DEVICE_FAMILY</key>
+				<string>1</string>
+				<key>PRODUCT_BUNDLE_IDENTIFIER</key>
+				<string>dev.starshelter.eclipsenative</string>
+				<key>PRODUCT_NAME</key>
+				<string>$(TARGET_NAME)</string>
+				<key>GENERATE_INFOPLIST_FILE</key>
+				<string>YES</string>
+				<key>INFOPLIST_KEY_CFBundleDisplayName</key>
+				<string>Eclipse Native</string>
+				<key>INFOPLIST_KEY_UILaunchScreen_Generation</key>
+				<string>YES</string>
+				<key>SWIFT_VERSION</key>
+				<string>5.0</string>
+				<key>SWIFT_EMIT_LOC_STRINGS</key>
+				<string>YES</string>
+				<key>CODE_SIGN_STYLE</key>
+				<string>Automatic</string>
+				<key>LD_RUNPATH_SEARCH_PATHS</key>
+				<array>
+					<string>$(inherited)</string>
+					<string>@executable_path/Frameworks</string>
+				</array>
+				<key>MARKETING_VERSION</key>
+				<string>0.2.0</string>
+				<key>CURRENT_PROJECT_VERSION</key>
+				<string>4</string>
+				<key>SWIFT_COMPILATION_MODE</key>
+				<string>wholemodule</string>
+			</dict>
+			<key>name</key>
+			<string>Release</string>
+		</dict>
+		<key>AB0000000000000000000012</key>
+		<dict>
+			<key>isa</key>
+			<string>XCConfigurationList</string>
+			<key>buildConfigurations</key>
+			<array>
+				<string>AB0000000000000000000010</string>
+				<string>AB0000000000000000000011</string>
+			</array>
+			<key>defaultConfigurationIsVisible</key>
+			<integer>0</integer>
+			<key>defaultConfigurationName</key>
+			<string>Release</string>
+		</dict>
+		<key>AB0000000000000000000013</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXNativeTarget</string>
+			<key>buildConfigurationList</key>
+			<string>AB0000000000000000000012</string>
+			<key>buildPhases</key>
+			<array>
+				<string>AB0000000000000000000006</string>
+				<string>AB0000000000000000000007</string>
+				<string>AB0000000000000000000008</string>
+				<string>AB0000000000000000000009</string>
+			</array>
+			<key>buildRules</key>
+			<array>
+			</array>
+			<key>dependencies</key>
+			<array>
+				<string>AB0000000000000000000014</string>
+			</array>
+			<key>name</key>
+			<string>EclipseHost</string>
+			<key>productName</key>
+			<string>EclipseHost</string>
+			<key>productReference</key>
+			<string>AB0000000000000000000002</string>
+			<key>productType</key>
+			<string>com.apple.product-type.application</string>
+		</dict>
+		<key>AB0000000000000000000014</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXTargetDependency</string>
+			<key>target</key>
+			<string>EB8F9C5AC3765D808158629F</string>
+			<key>targetProxy</key>
+			<string>AB0000000000000000000015</string>
+		</dict>
+		<key>AB0000000000000000000015</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXContainerItemProxy</string>
+			<key>containerPortal</key>
+			<string>51E5A4439AD45FECAAC4773B</string>
+			<key>proxyType</key>
+			<integer>1</integer>
+			<key>remoteGlobalIDString</key>
+			<string>EB8F9C5AC3765D808158629F</string>
+			<key>remoteInfo</key>
+			<string>EclipseNative</string>
 		</dict>
 	</dict>
 	<key>rootObject</key>
