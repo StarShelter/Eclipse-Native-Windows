@@ -1,4 +1,6 @@
 # Eclipse Native
+> **Windows 侧载实验版：**本 Fork 新增 iPhone 宿主和 GitHub Actions 生成的**未签名** IPA，用于尝试通过第三方 WatchBridge 安装。**尚未通过 Apple Watch 真机验证。**请阅读 [Windows 安装指南](docs/windows-sideload.zh-CN.md)。下方为原版 Mac/Xcode 安装方法。
+
 
 [English](README.md) · **简体中文** · [智能体安装 Skill](.agents/skills/install-eclipse-native/SKILL.md) · [MIT 许可证](LICENSE)
 

@@ -1,0 +1,81 @@
+name: Build unsigned WatchBridge companion IPA
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "Host/**"
+      - "Watch/**"
+      - "Shared/**"
+      - "EclipseNative.xcodeproj/**"
+      - "scripts/package_companion.py"
+      - ".github/workflows/build-companion.yml"
+  push:
+    branches: [main]
+    paths:
+      - "Host/**"
+      - "Watch/**"
+      - "Shared/**"
+      - "EclipseNative.xcodeproj/**"
+      - "scripts/package_companion.py"
+      - ".github/workflows/build-companion.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: xcode-27
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Inspect Apple toolchain
+        run: |
+          xcodebuild -version
+          xcodebuild -showsdks
+          xcodebuild -list -project EclipseNative.xcodeproj
+      - name: Validate Xcode project and metadata
+        run: |
+          plutil -lint EclipseNative.xcodeproj/project.pbxproj Watch/Info.plist
+          /usr/bin/python3 - <<'PY'
+          import plistlib
+          from pathlib import Path
+          with Path("EclipseNative.xcodeproj/project.pbxproj").open("rb") as f:
+              project = plistlib.load(f)
+          targets = [project["objects"][key]["name"] for key in project["objects"][project["rootObject"]]["targets"]]
+          print("Xcode targets:", targets)
+          assert "EclipseHost" in targets and "EclipseNative" in targets
+          PY
+      - name: Compile iPhone host and embedded Apple Watch app
+        shell: bash
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -project EclipseNative.xcodeproj \
+            -scheme EclipseHost \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath "$PWD/.build/ci" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            build 2>&1 | tee xcodebuild-companion.log
+      - name: Create unsigned IPA and validate companion structure
+        run: |
+          python3 scripts/package_companion.py \
+            --app .build/ci/Build/Products/Release-iphoneos/EclipseHost.app \
+            --output dist/EclipseNative-companion-unsigned.ipa
+      - name: Upload unsigned IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: EclipseNative-companion-unsigned
+          path: dist/EclipseNative-companion-unsigned.ipa
+          retention-days: 14
+          if-no-files-found: error
+      - name: Upload build log on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: companion-build-log
+          path: xcodebuild-companion.log
+          retention-days: 7
+          if-no-files-found: ignore

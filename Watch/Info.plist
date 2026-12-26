@@ -45,6 +45,10 @@
 	<key>WKApplication</key>
 	<true/>
 	<key>WKWatchOnly</key>
+	<false/>
+	<key>WKCompanionAppBundleIdentifier</key>
+	<string>dev.starshelter.eclipsenative</string>
+	<key>WKRunsIndependentlyOfCompanionApp</key>
 	<true/>
 	<key>WKBackgroundModes</key>
 	<array>
